@@ -19,7 +19,7 @@ All content is listed with the newest entries at the top where applicable.
     1. [Temporary Exhibitions](http://data.library.amnh.org/archives-authorities/results/?q=recordId:*amnhc_5*)
     1. [Buildings](http://data.library.amnh.org/archives-authorities/results/?q=recordId:*amnhc_7*) (only Building 1 available currently)
 1. [AMNH Publications](http://digitallibrary.amnh.org/handle/2246/6049) (full-text searchable) - Annual Reports, Hall Guides and American Museum Journal / Natural History in particular
-1. Guides and Natural History also on Biodiversity Heritage Library (BHL)
+1. Guides and Natural History also on [Biodiversity Heritage Library (BHL)](https://www.biodiversitylibrary.org/)
     1. [American Museum Journal](https://www.biodiversitylibrary.org/bibliography/11915#/summary)
     1. [Guides](https://www.biodiversitylibrary.org/bibliography/68174#/summary)
     1. [Natural History](https://www.biodiversitylibrary.org/bibliography/39140#/summary)
@@ -32,6 +32,7 @@ All content is listed with the newest entries at the top where applicable.
 
 1. [Photographic Collection image visualization](https://amnh-sciviz.github.io/image-collection/)
 1. [AMNH Time Machine 2.0](https://amnh-sciviz.github.io/amnh-time-machine/)
+1. [Video mockup of exploring AMNH history through collections](https://www.dropbox.com/s/cfh9cplkjwt6tvo/amnh_150_mockup_2019-03-19_with_sound.mp4?dl=0)
 1. [Hack the Stacks Museum Time Machine](https://github.com/amnh/HackTheStacks/wiki/Museum-Time-Machine)
 
 ## Press
