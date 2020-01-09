@@ -19,6 +19,7 @@ All content is listed with the newest entries at the top where applicable.
     1. [Temporary Exhibitions](http://data.library.amnh.org/archives-authorities/results/?q=recordId:*amnhc_5*)
     1. [Buildings](http://data.library.amnh.org/archives-authorities/results/?q=recordId:*amnhc_7*) (only Building 1 available currently)
 1. [AMNH Publications](http://digitallibrary.amnh.org/handle/2246/6049) (full-text searchable) - Annual Reports, Hall Guides and American Museum Journal / Natural History in particular
+1. [AMNH Library Digital Repository](https://digitallibrary.amnh.org/)
 1. Guides and Natural History also on [Biodiversity Heritage Library (BHL)](https://www.biodiversitylibrary.org/)
     1. [American Museum Journal](https://www.biodiversitylibrary.org/bibliography/11915#/summary)
     1. [Guides](https://www.biodiversitylibrary.org/bibliography/68174#/summary)
