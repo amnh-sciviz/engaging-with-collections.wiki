@@ -37,7 +37,7 @@ All content is listed with the newest entries at the top where applicable.
 1. [Video mockup of exploring AMNH history through collections](https://www.dropbox.com/s/cfh9cplkjwt6tvo/amnh_150_mockup_2019-03-19_with_sound.mp4?dl=0)
 1. [Hack the Stacks Museum Time Machine](https://github.com/amnh/HackTheStacks/wiki/Museum-Time-Machine)
 
-## External links
+## External links and resources
 
 1. [Official press release from Knight Foundation](https://knightfoundation.org/press/releases/shaping-the-future-of-technology-in-museums-knight-invests-750000-in-five-experiments-using-immersive-technology-in-the-arts/) _(2019-11-20)_
 1. [Official press release from Microsoft](https://www.microsoft.com/inculture/arts/the-knight-foundation/) _(2019-11-20)_
