@@ -1,6 +1,6 @@
 # AMNH - Engaging with collections Wiki
 
-All content is listed with the newest entries at the top.
+All content is listed with the newest entries at the top where applicable.
 
 ## Documents
 
@@ -9,8 +9,30 @@ All content is listed with the newest entries at the top.
 
 ## AMNH resources
 
-1. [Digital Special Collections](https://lbry-web-007.amnh.org/digital/index.php)
-1. [Archives authorities](http://data.library.amnh.org/archives-authorities/)
+1. [AMNH Digital special collections](https://lbry-web-007.amnh.org/digital/index.php)
+1. [AMNH Archives authorities / EAC records](http://data.library.amnh.org/archives-authorities/)
+    1. [Museum](http://data.library.amnh.org/archives-authorities/id/amnhc_0000001)
+    1. [People](http://data.library.amnh.org/archives-authorities/results/?q=recordId:*amnhp_1*)
+    1. [Expeditions](http://data.library.amnh.org/archives-authorities/results/?q=recordId:*amnhc_2*)
+    1. [Departments](http://data.library.amnh.org/archives-authorities/results/?q=recordId:*amnhc_3*)
+    1. [Permanent Exhibitions](http://data.library.amnh.org/archives-authorities/results/?q=recordId:*amnhc_4*)
+    1. [Temporary Exhibitions](http://data.library.amnh.org/archives-authorities/results/?q=recordId:*amnhc_5*)
+    1. [Buildings](http://data.library.amnh.org/archives-authorities/results/?q=recordId:*amnhc_7*) (only Building 1 available currently)
+1. [AMNH Publications](http://digitallibrary.amnh.org/handle/2246/6049) (full-text searchable) - Annual Reports, Hall Guides and American Museum Journal / Natural History in particular
+1. Guides and Natural History also on Biodiversity Heritage Library (BHL)
+    1. [American Museum Journal](https://www.biodiversitylibrary.org/bibliography/11915#/summary)
+    1. [Guides](https://www.biodiversitylibrary.org/bibliography/68174#/summary)
+    1. [Natural History](https://www.biodiversitylibrary.org/bibliography/39140#/summary)
+1. [Hack the Stacks Wiki](https://github.com/amnh/HackTheStacks/wiki)
+1. [Digitized images of Halls](http://lbry-web-007.amnh.org/digital/halls/)
+1. [Anthropology collections database](https://anthro.amnh.org/collections)
+1. [Historical floor plans](https://github.com/amnh/HackTheStacks/tree/master/challenges/Museum_Time_Machine/images)
+
+## Prior work
+
+1. [Photographic Collection image visualization](https://amnh-sciviz.github.io/image-collection/)
+1. [AMNH Time Machine 2.0](https://amnh-sciviz.github.io/amnh-time-machine/)
+1. [Hack the Stacks Museum Time Machine](https://github.com/amnh/HackTheStacks/wiki/Museum-Time-Machine)
 
 ## Press
 
