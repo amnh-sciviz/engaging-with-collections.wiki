@@ -2,6 +2,12 @@
 
 All content is listed with the newest entries at the top where applicable.
 
+## Prototypes and Research
+
+1. [Repository for working with Anthro database](https://github.com/amnh-sciviz/anthro-collections)
+    - [Data output](https://github.com/amnh-sciviz/anthro-collections/tree/master/data)
+    - [Reports](https://github.com/amnh-sciviz/anthro-collections/tree/master/reports)
+
 ## Documents
 
 1. [Rough project timeline](https://docs.google.com/spreadsheets/d/19uo9W12XVZ2dw40hForgegB_HeYqSJJMjvO4tYoUM44/edit?usp=sharing) _(2020-01-09)_
