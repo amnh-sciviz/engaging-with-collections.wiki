@@ -48,4 +48,6 @@ All content is listed with the newest entries at the top where applicable.
 
 1. [Official press release from Knight Foundation](https://knightfoundation.org/press/releases/shaping-the-future-of-technology-in-museums-knight-invests-750000-in-five-experiments-using-immersive-technology-in-the-arts/) _(2019-11-20)_
 1. [Official press release from Microsoft](https://www.microsoft.com/inculture/arts/the-knight-foundation/) _(2019-11-20)_
-1. [Google t-SNE map](https://artsexperiments.withgoogle.com/tsnemap/)
+1. [Google Arts & Culture Experiments](https://experiments.withgoogle.com/collection/arts-culture#/about):
+    1. [Google t-SNE map](https://artsexperiments.withgoogle.com/tsnemap/)
+    1. [Curator Table](https://artsexperiments.withgoogle.com/curatortable)
