@@ -55,3 +55,4 @@ All content is listed with the newest entries at the top where applicable.
     1. [Curator Table](https://artsexperiments.withgoogle.com/curatortable)
     1. [Freefall](https://artsexperiments.withgoogle.com/freefall/)
     1. [PixPlot](https://github.com/YaleDHLab/pix-plot)
+1. [Museum of the World](https://britishmuseum.withgoogle.com/) by British Museum and Google; demonstrates a timeline in 3D space
