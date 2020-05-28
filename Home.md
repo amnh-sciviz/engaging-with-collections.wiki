@@ -4,6 +4,7 @@ All content is listed with the newest entries at the top where applicable.
 
 ## Prototypes and Research
 
+1. [Anthro items in 3D space](https://amnh-sciviz.github.io/collection-visualization-ui/apps/sample/) _(under construction)_
 1. [Anthro items + expedition data on a timeline](https://amnh-sciviz.github.io/engaging-with-collections/timeline/)
 1. [Anthro database dot visualization](https://amnh-sciviz.github.io/engaging-with-collections/dots/) inspired by [XKCD comic](https://xkcd.com/radiation/)
 1. [Basic interface for querying Anthro data](https://amnh-sciviz.github.io/text-visualizer/)
