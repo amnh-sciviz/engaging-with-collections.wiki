@@ -60,3 +60,6 @@ All content is listed with the newest entries at the top where applicable.
     1. [PixPlot](https://github.com/YaleDHLab/pix-plot)
 1. [Museum of the World](https://britishmuseum.withgoogle.com/) by British Museum and Google; demonstrates a timeline in 3D space
 1. [Histography](http://histography.io/) - timeline of 14 billion years of history
+1. [ArtLens Wall in Cleveland Museum of Art](https://www.clevelandart.org/artlens-gallery/artlens-wall)
+    1. [ArtLens Exhibition](https://www.clevelandart.org/artlens-gallery/artlens-exhibition)
+    1. [ArtLens App](https://www.clevelandart.org/artlens-gallery/artlens-app)
