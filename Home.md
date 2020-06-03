@@ -63,4 +63,4 @@ All content is listed with the newest entries at the top where applicable.
 1. [ArtLens Wall in Cleveland Museum of Art](https://www.clevelandart.org/artlens-gallery/artlens-wall)
     1. [ArtLens Exhibition](https://www.clevelandart.org/artlens-gallery/artlens-exhibition)
     1. [ArtLens App](https://www.clevelandart.org/artlens-gallery/artlens-app)
-    1. [Another Version of this in Japan](https://www.youtube.com/watch?v=4Yj3F1d87wc)
+    1. [Another Version of this in Miyoshi Mononoke Museum](https://www.youtube.com/watch?v=4Yj3F1d87wc)
