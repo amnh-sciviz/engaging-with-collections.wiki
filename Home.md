@@ -4,7 +4,7 @@ All content is listed with the newest entries at the top where applicable.
 
 ## Prototypes and Research
 
-1. [A prototype that visualizes anthro collections over time in a 3D "tunnel"](https://amnh-sciviz.github.io/collection-visualization-ui/apps/sample/)
+1. [A prototype that visualizes anthro collections over time in a 3D "tunnel"](hhttps://amnh-sciviz.github.io/engaging-with-collections/archive/collection-visualization-ui-2020-07-16/apps/sample/)
 1. [A rough mock-up of how we can represent different scales within the collections](https://xd.adobe.com/view/e39cefe6-fc28-475a-50dd-0c169ea52ad1-95ad/?fullscreen) _(2020-06-11)_
 1. [Anthro items in 3D space](https://amnh-sciviz.github.io/engaging-with-collections/archive/collection-visualization-ui-2020-07-12/apps/sample/)
 1. [Anthro items + expedition data on a timeline](https://amnh-sciviz.github.io/engaging-with-collections/timeline/)
