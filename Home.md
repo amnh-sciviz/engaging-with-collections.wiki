@@ -52,6 +52,7 @@ All content is listed with the newest entries at the top where applicable.
 1. [AMNH Time Machine 2.0](https://amnh-sciviz.github.io/amnh-time-machine/)
 1. [Video mockup of exploring AMNH history through collections](https://www.dropbox.com/s/cfh9cplkjwt6tvo/amnh_150_mockup_2019-03-19_with_sound.mp4?dl=0)
 1. [Hack the Stacks Museum Time Machine](https://github.com/amnh/HackTheStacks/wiki/Museum-Time-Machine)
+1. [Spreadsheet of museum timeline](https://docs.google.com/spreadsheets/d/1s-qVntx0lMCaRQdzyvIkTTbZtPWm8DlFzTWDT-E6We0/edit#gid=0)
 
 ## External links and resources
 
