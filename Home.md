@@ -4,6 +4,7 @@ All content is listed with the newest entries at the top where applicable.
 
 ## Prototypes and Research
 
+1. [Utility for testing out WebVR](https://amnh-sciviz.github.io/webvr-sandbox/) _(2021-02-18)_
 1. [The latest prototype showing a few different 3d layouts](https://amnh-sciviz.github.io/collection-visualization-ui/apps/sample/) - Also [a screen recording](https://vimeo.com/442786677/68c5541185) is available. _(2020-07-30)_
 1. [A prototype that visualizes anthro collections over time in a 3D "tunnel"](https://amnh-sciviz.github.io/engaging-with-collections/archive/collection-visualization-ui-2020-07-16/apps/sample/)  _(2020-07-16)_
 1. [A sketch showing how to represent regions over time](https://github.com/amnh-sciviz/engaging-with-collections/blob/master/docs/sketch_2020-07-02.pdf) _(2020-07-02)_
