@@ -59,6 +59,7 @@ All content is listed with the newest entries at the top where applicable.
 
 ## External links and resources
 
+1. [Example of navigation in 3D space](https://space.s4y.us/)
 1. [Official press release from Knight Foundation](https://knightfoundation.org/press/releases/shaping-the-future-of-technology-in-museums-knight-invests-750000-in-five-experiments-using-immersive-technology-in-the-arts/) _(2019-11-20)_
 1. [Official press release from Microsoft](https://www.microsoft.com/inculture/arts/the-knight-foundation/) _(2019-11-20)_
 1. [Google Arts & Culture Experiments](https://experiments.withgoogle.com/collection/arts-culture#/about):
