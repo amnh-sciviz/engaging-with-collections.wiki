@@ -20,6 +20,7 @@ All content is listed with the newest entries at the top where applicable.
 
 ## Documents
 
+1. [Collectionscope Draft Stories](https://docs.google.com/document/d/1PZWONABeSk7lsUo7SMmGNyWbi-s9lIIMIkJiVSikcX8/edit) _(2021-02-25)_
 1. [Spring 2021 delivery roadmap](https://docs.google.com/document/d/1R1LFfRMiAlnFyU4F2ugexJ15-qfN-nBqCvSfYHh1zmQ/edit#) _(2021-02-10)_
 1. [Post-Covid19 notes](https://docs.google.com/document/d/1im1VywC5Rc_Tplny_9-BE0LZkX0KsogrvARqwn2CmG4/edit?usp=sharing) _(2020-06-03)_
 1. [Rough project timeline](https://docs.google.com/spreadsheets/d/19uo9W12XVZ2dw40hForgegB_HeYqSJJMjvO4tYoUM44/edit?usp=sharing) _(2020-01-09)_
