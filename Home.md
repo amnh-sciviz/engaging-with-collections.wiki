@@ -19,6 +19,10 @@ All content is listed with the newest entries at the top where applicable.
     - [Data output](https://github.com/amnh-sciviz/anthro-collections/tree/master/data)
     - [Reports](https://github.com/amnh-sciviz/anthro-collections/tree/master/reports)
 
+## Assets
+
+Assets can be found in the [project Dropbox folder](https://www.dropbox.com/sh/3kwbk1x1t5q364i/AADEInBpoAT2gxU1DKeLP4M5a?dl=0)
+
 ## Documents
 
 1. [Collectionscope Draft Stories](https://docs.google.com/document/d/1PZWONABeSk7lsUo7SMmGNyWbi-s9lIIMIkJiVSikcX8/edit) _(2021-02-25)_
