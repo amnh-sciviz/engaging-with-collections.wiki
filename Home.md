@@ -8,7 +8,7 @@ All content is listed with the newest entries at the top where applicable.
 1. [Mock-up for updated UI/UX](https://xd.adobe.com/view/7fd4e013-8c5d-4cbd-ad1e-0f68b770b60f-2a87/?fullscreen) _(2021-02-19)_
     - [link to source file](https://xd.adobelanding.com/en/xd-cloud-file-launch/?name=https%3A%2F%2Fcc-api-storage.adobe.io%2Fid%2Furn%3Aaaid%3Asc%3AUS%3Ac1fa635a-bdf1-448e-a0b0-c105f8e6bca3)
 1. [Utility for testing out WebVR](https://amnh-sciviz.github.io/webvr-sandbox/) _(2021-02-18)_
-1. [The latest prototype showing a few different 3d layouts](https://amnh-sciviz.github.io/collectionscope/apps/sample/) - Also [a screen recording](https://vimeo.com/442786677/68c5541185) is available. _(2020-07-30)_
+1. [The latest prototype showing a few different 3d layouts](https://amnh-sciviz.github.io/collectionscope/apps/amnh/) - Also [a screen recording](https://vimeo.com/442786677/68c5541185) is available. _(2020-07-30)_
 1. [A prototype that visualizes anthro collections over time in a 3D "tunnel"](https://amnh-sciviz.github.io/engaging-with-collections/archive/collection-visualization-ui-2020-07-16/apps/sample/)  _(2020-07-16)_
 1. [A sketch showing how to represent regions over time](https://github.com/amnh-sciviz/engaging-with-collections/blob/master/docs/sketch_2020-07-02.pdf) _(2020-07-02)_
 1. [A rough mock-up of how we can represent different scales within the collections](https://xd.adobe.com/view/e39cefe6-fc28-475a-50dd-0c169ea52ad1-95ad/?fullscreen) _(2020-06-11)_
