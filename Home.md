@@ -2,6 +2,13 @@
 
 All content is listed with the newest entries at the top where applicable.
 
+## Final project links:
+
+1. [Project landing page](https://amnh-sciviz.github.io/collectionscope/)
+1. [Github repository](https://github.com/amnh-sciviz/collectionscope#readme)
+1. [Demo with commentary](https://vimeo.com/534581729/34d9c92d4e)
+1. [Mobile + VR demo](https://vimeo.com/535039401/e9ea437d7e)
+
 ## Prototypes and Research
 
 1. [Mock-up for project index page](https://xd.adobe.com/view/16747531-636c-424d-a690-2be32beb69ce-4327/?fullscreen#access_token=eyJhbGciOiJSUzI1NiIsIng1dSI6Imltc19uYTEta2V5LTEuY2VyIn0.eyJpZCI6IjE2MTcyMTY5MDgzMDhfNmQ3YWY4NTUtOTM2OC00OWFmLWJkNmYtYTYzYjAwZWVmYjY0X3VlMSIsImNsaWVudF9pZCI6IkNvbWV0V2ViMSIsInVzZXJfaWQiOiJEMkEzODQ3MTU3MjEyMjBBN0YwMDAxMDFAQWRvYmVJRCIsInR5cGUiOiJhY2Nlc3NfdG9rZW4iLCJhcyI6Imltcy1uYTEiLCJhYV9pZCI6IkQyQTM4NDcxNTcyMTIyMEE3RjAwMDEwMUBBZG9iZUlEIiwiZmciOiJWS0NYWVg1MlZMRzVOSDRDRzRaTFJIUUFDVT09PT09PSIsInNpZCI6IjE2MTM2MTg0MTcwNTRfMWI4NTYzMmItZDNkMy00NThlLTg0YTUtYWYwZjJkNzM2ZDIzX3VlMSIsIm1vaSI6ImM3YWI5NDZlIiwiZXhwaXJlc19pbiI6Ijg2NDAwMDAwIiwiY3JlYXRlZF9hdCI6IjE2MTcyMTY5MDgzMDgiLCJzY29wZSI6IiJ9.NCGZxfFGVHqIUmSulsmMDGGUPXTdGSB9EMZZeJspa4b3vrjUooVqpP9EKRZ8vACZo_PZuO6n51nd1KHB9PGT-Lg2smLTit-OAMOkTBf9um4Pak2Pjh5rS67dHN_1zgARS1pMjag7EuJsP062rVvQbm14S6iEQVOp6Ntt3Lr2wPWTvqsB3T_sHZfK6NvpILq4EfFPjizYwLJPdkeQTGhx9AC2Apie6tNeR_tRn3uIbLejJeuc-oCvk_dec-FiT0lCpv3zU0kLRKjvgVBKUVqhEGxYcmZpAArG0ym_W9k8CWHpaJI5iKlfdNi0TwEccOG4eWa29W3jRdir56npmkyrmw&token_type=bearer&expires_in=86399997) _(2021-03-31)_
